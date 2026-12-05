@@ -1,0 +1,20 @@
+{
+  "name": "sapien",
+  "package": "sapien",
+  "version": "1.0.0",
+  "title": "مكتبة sapien — مكتبة sapien للغة APL للغة APL",
+  "description": "مكتبة sapien للغة APL. كلمات عربية للغة APL تلف حزمة sapien.",
+  "entry": "sapien_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sapien"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sapien"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sapien"
+}
