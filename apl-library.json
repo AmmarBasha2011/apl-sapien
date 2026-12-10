@@ -3,7 +3,7 @@
  "package": "sapien",
  "version": "1.0.0",
  "title": "مكتبة sapien للغة APL",
- "description": "مكتبة sapien للغة APL. كلمات عربية للغة APL تلف حزمة sapien.",
+ "description": "محاكاة بيئات تفاعلية للروبوتات بأسماء عربية: المشاهد والأصول والتحميل.",
  "entry": "sapien_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
